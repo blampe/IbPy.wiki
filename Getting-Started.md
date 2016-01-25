@@ -1,3 +1,5 @@
+Getting Started - instructions for installation and general use
+
 # Synopsis
 
     from ib.opt import ibConnection, message
