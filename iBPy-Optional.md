@@ -1,3 +1,5 @@
+Using the optional IbPy interface - how to use the optional, more Pythonic interface
+
 # Synopsis
     from ib.opt import ibConnection, message
     
